@@ -1,5 +1,3 @@
-<img width="1200" height="405" alt="image" src="https://github.com/user-attachments/assets/419f0c03-e47a-4c6b-8194-e00cbdbdba95" />
-
 # Hi, I'm Komal!!
 
 🎀 **just chilling and building stuff**
