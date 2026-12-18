@@ -1,49 +1,42 @@
-# Hi, I'm Komal!!
+# Komal Kumari
 
-🎀 **just chilling and building stuff**
+Computer Science undergraduate interested in financial technology and full-stack product development.
 
-## Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,react,tailwind,git,github,vscode,supabase,figma" />
-</p>
+I enjoy building software at the intersection of technology, finance, and product design. My work primarily revolves around financial systems, investment tools, algorithmic trading, and end-to-end web applications.
 
-> Building things that make me feel excited.
+## Areas of Interest
 
-## Current Projects
+- **Financial Technology:** Algorithmic trading, backtesting systems, portfolio management, investment analytics, and financial software.
+- **Full-Stack Development:** End-to-end application development, product engineering, frontend architecture, and interactive web applications.
 
-### **📉 Quant / Financial Engineering**
-- 📈 **[Algorithmic trading platform](https://github.com/Komxxd/strategy-builder)** - An Algorithmic trading platform that works with Angel One Broker.
-- ⚙️ **[Backtesting Engine](https://github.com/Komxxd/backtesting-engine)** - Backtesting engine for the algorithmic trading platform.
-- 📊 **[Portfolio Management System](https://github.com/Komxxd/portfolio-management)** - An advanced portfolio management system.
+## Projects
 
-### **🏗️ Product & Full-Stack Systems**
-- 🎬 **[ListLinkd](https://listlinkd.com/)** - a web app to track books, films, and shows.
-- 🏋️‍♀️ **[FitXP](https://fitxp.vercel.app/)** - gamified fitness web app.
+### Financial Technology & Quantitative Systems
 
-### **🤖 AI / Intelligent Systems**
-- 📊 **[Stock Prediction LSTM Model](https://github.com/Komxxd/stock-prediction)** - A stock direction prediction made using LSTM model
-- 🤖 **[Askify](https://github.com/Komxxd/AskifyPDF)** - A RAG based local LLM for chating with PDF files
+- **[Algorithmic Trading Platform](https://github.com/Komxxd/strategy-builder)** — An algorithmic trading platform integrated with the Angel One broker, focused on strategy execution and automated trading workflows.
+- **[Backtesting Engine](https://github.com/Komxxd/backtesting-engine)** — A backtesting engine for evaluating trading strategies using historical market data.
+- **[Portfolio Management System](https://github.com/Komxxd/portfolio-management)** — A portfolio management application featuring transaction tracking, performance analytics, P&L calculations, and investment monitoring.
 
-## GitHub Activity
+### Full-Stack Applications
 
-<div align="center">
+- **[ListLinkd](https://listlinkd.com/)** — A web application for organizing and tracking books, films, and television shows.
+- **[FitXP](https://fitxp.vercel.app/)** — A gamified fitness application combining fitness tracking with game-inspired progression.
 
-  ![snake gif](https://github.com/Komxxd/Komxxd/blob/output/github-snake-dark.svg)
-</div>
+### Other Projects
 
-<p align="center">
-<a href="https://github.com/Komxxd">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Komxxd&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Komxxd&layout=compact&langs_count=8&theme=dark"/>
-</a>
-</p>
+- **[Askify](https://github.com/Komxxd/AskifyPDF)** — A local LLM-powered RAG application for interacting with PDF documents.
+- **[Stock Prediction Model](https://github.com/Komxxd/stock-prediction)** — An experimental LSTM-based model for predicting stock price direction.
+
+## Technologies
+
+**Languages:** C++, Python, Java, JavaScript
+
+**Frontend:** React, Tailwind CSS
+
+**Tools & Platforms:** Git, GitHub, VS Code, Supabase, Figma
 
 ## Connect
-<p align="center">
-  <a href="https://www.linkedin.com/in/komal-kumari-395309285"><img src="https://img.shields.io/badge/LinkedIn-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=74c7ec"/></a>
-  <a href="mailto:komalkumari0999@gmail.com"><img src="https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logoColor=f5c2e7"/></a>
-</p>
+
+[LinkedIn](https://www.linkedin.com/in/komal-kumari-395309285) · [Email](mailto:komalkumari0999@gmail.com)
 
 ---
-
-
