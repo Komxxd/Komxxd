@@ -29,7 +29,7 @@ I enjoy building software at the intersection of technology, finance, and produc
 
 ## Technologies
 
-**Languages:** C++, Python, Java, JavaScript
+**Languages:** C++, Python, Java, JavaScript, TypeScript
 
 **Frontend:** React, Tailwind CSS
 
