@@ -1,8 +1,6 @@
 # Komal Kumari
 
-Computer Science undergraduate interested in financial technology and full-stack product development.
-
-I enjoy building software at the intersection of technology, finance, and product design. My work primarily revolves around financial systems, investment tools, algorithmic trading, and end-to-end web applications.
+Computer Science undergraduate interested in financial technology and full-stack product development. I enjoy building software at the intersection of technology, finance, and product design. My work primarily revolves around financial systems, investment tools, algorithmic trading, and end-to-end web applications.
 
 ## Areas of Interest
 
